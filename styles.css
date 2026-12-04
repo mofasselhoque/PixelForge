@@ -92,6 +92,45 @@ main {
     margin: 2rem auto;
 }
 
+.about-content {
+    max-width: 52rem;
+    margin: 3rem auto;
+    padding: clamp(1.5rem, 5vw, 3.5rem);
+    background: var(--color-bg-alt);
+    border: 2px solid var(--color-border);
+    border-left: 6px solid var(--color-accent);
+    box-shadow: 8px 8px 0 var(--color-surface);
+}
+
+.about-content .eyebrow {
+    margin: 0 0 0.75rem;
+    color: var(--color-secondary);
+    font-family: "Courier New", monospace;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+}
+
+.about-content h1 {
+    margin: 0 0 1.5rem;
+    color: var(--color-text);
+    font-family: "Courier New", monospace;
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    text-transform: uppercase;
+    text-shadow: 3px 3px 0 var(--color-accent);
+}
+
+.about-content p:not(.eyebrow) {
+    margin: 0 0 1.25rem;
+    color: var(--color-text-muted);
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+.about-content p:last-child {
+    margin-bottom: 0;
+}
+
 .hero {
     min-height: 23rem;
     display: grid;
